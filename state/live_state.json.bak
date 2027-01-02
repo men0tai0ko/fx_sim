@@ -1,0 +1,26 @@
+{
+  "broker": {
+    "cash": 687696.9778753796,
+    "positions": {
+      "USDJPY=X": {
+        "qty": 1865.5980217174201,
+        "cost_jpy": 296170.9252001299
+      }
+    }
+  },
+  "peaks": {
+    "USDJPY=X": 162.5500030517578
+  },
+  "targets": {
+    "USDJPY=X": 0.3
+  },
+  "stopped": [
+    "AUDJPY=X",
+    "EURJPY=X"
+  ],
+  "cooldown": {},
+  "last_plan_date": "2027-01-02",
+  "started": "2026-08-25 23:03:30",
+  "peak_equity": 1002297.3836244217,
+  "updated": "2027-01-02 19:30:13"
+}
